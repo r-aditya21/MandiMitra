@@ -1,7 +1,6 @@
-
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import dynamic from 'next/dynamic'
 import { ArrowRight, MapPin } from 'lucide-react'
 import { CROPS, CropId, inr } from '@/lib/data'
@@ -36,6 +35,12 @@ export default function HomeScreen({
   const [hot, setHot] = useState(true)
   const [cold, setCold] = useState(true)
 
+  // Bottom sheet slider state
+  const [collapsed, setCollapsed] = useState(false)
+  const [dragY, setDragY] = useState(0)
+  const [isDragging, setIsDragging] = useState(false)
+  const startYRef = useRef(0)
+
   const { mandis, zones, loading, error } = useMarketData()
 
   useEffect(() => {
@@ -57,11 +62,50 @@ export default function HomeScreen({
       )
     : 0
 
+  // Pointer handlers for sliding down & up
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    e.currentTarget.setPointerCapture(e.pointerId)
+    startYRef.current = e.clientY
+    setIsDragging(true)
+  }
+
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!isDragging) return
+    const delta = e.clientY - startYRef.current
+    // Restrict drag direction based on current state
+    if (!collapsed) {
+      setDragY(Math.max(0, delta)) // Only allow dragging down when open
+    } else {
+      setDragY(Math.min(0, delta)) // Only allow dragging up when collapsed
+    }
+  }
+
+  const handlePointerUp = () => {
+    if (!isDragging) return
+    setIsDragging(false)
+
+    // Tap (minimal movement) toggles open/closed
+    if (Math.abs(dragY) < 6) {
+      setCollapsed((prev) => !prev)
+    } else if (!collapsed && dragY > 50) {
+      // Swiped down far enough -> collapse
+      setCollapsed(true)
+    } else if (collapsed && dragY < -50) {
+      // Swiped up far enough -> expand
+      setCollapsed(false)
+    }
+
+    setDragY(0)
+  }
+
   return (
-    <div className="relative h-full">
+    <div className="relative h-full overflow-hidden">
       <MapView
         selected={sel}
-        onSelect={(x) => setSel(x.id)}
+        onSelect={(x) => {
+          setSel(x.id)
+          setCollapsed(false) // Automatically slide up when a map pin is clicked
+        }}
         crop={crop}
         mandis={mandis}
         zones={zones}
@@ -101,9 +145,28 @@ export default function HomeScreen({
         </div>
       )}
 
-      {/* Market Card */}
-      <div className="absolute z-[500] bottom-0 inset-x-0 bg-surface/98 backdrop-blur-lg border-t border-line rounded-t-[26px] px-4 pt-2.5 pb-4 shadow-sheet">
-        <div className="w-10 h-1 rounded-full bg-line mx-auto mb-3" />
+      {/* Market Card (Draggable Bottom Sheet) */}
+      <div
+        style={{
+          transform: collapsed
+            ? `translateY(calc(100% - 76px + ${dragY}px))`
+            : `translateY(${dragY}px)`,
+        }}
+        className={`absolute z-[500] bottom-0 inset-x-0 bg-surface/98 backdrop-blur-lg border-t border-line rounded-t-[26px] px-4 pt-2 pb-4 shadow-sheet ${
+          isDragging ? 'transition-none' : 'transition-transform duration-300 ease-out'
+        }`}
+      >
+        {/* Drag Handle Area */}
+        <div
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerUp}
+          className="py-2 -mt-1 mb-1 cursor-grab active:cursor-grabbing touch-none select-none"
+          title={collapsed ? 'Slide up for details' : 'Slide down to minimize'}
+        >
+          <div className="w-10 h-1.5 rounded-full bg-line mx-auto" />
+        </div>
 
         {m ? (
           <>
