@@ -183,7 +183,7 @@ export default function PricesScreen({
                         fontSize: '12px',
                         fontWeight: 700,
                       }}
-                      formatter={(v: number) => [inr(v), 'Modal price']}
+                      formatter={(value) => [`₹${Number(value ?? 0)}`, 'Price']}
                     />
 
                     <Area
