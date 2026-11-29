@@ -1,26 +1,164 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
 
+/* Register custom theme colors */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-forest: var(--forest);
+  --color-forest-mid: var(--forest-mid);
+  --color-fresh: var(--fresh);
+  --color-amber: var(--amber);
+
+  --shadow-card: 0 2px 8px rgb(0 0 0 / 0.06);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --paper: #f6f4ee;
+  --surface: #ffffff;
+  --ink: #132218;
+  --muted: #5a6d60;
+  --line: #e4dfd3;
+  --forest: #0f3d24;
+  --forest-mid: #1a5c38;
+  --fresh: #16a34a;
+  --amber: #d97706;
+}
+
+.dark {
+  --paper: #0b140f;
+  --surface: #132119;
+  --ink: #ecf3ee;
+  --muted: #8ea395;
+  --line: #213529;
+  --forest: #4ade80;
+  --forest-mid: #22c55e;
+  --fresh: #22c55e;
+  --amber: #fbbf24;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--paper);
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-line rounded-2xl p-3.5 mb-3 shadow-card transition-all duration-150;
+  }
+  .btn {
+    @apply bg-[#0f3d24] dark:bg-[#22c55e] text-white dark:text-[#071a0e] rounded-xl px-4 py-2.5 text-[13px] font-bold tracking-tight inline-flex items-center justify-center gap-1.5 shadow-sm hover:opacity-95 active:scale-[0.97] transition-all cursor-pointer;
+  }
+  .btn-o {
+    @apply bg-surface text-forest border border-forest/35 rounded-xl px-3.5 py-2 text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 hover:bg-forest/5 active:scale-[0.97] transition-all cursor-pointer;
+  }
+  .chip {
+    @apply border border-line bg-surface text-ink rounded-full px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap inline-flex items-center gap-1.5 transition-all cursor-pointer shadow-sm;
+  }
+  .chip-on {
+    @apply bg-[#0f3d24] dark:bg-[#22c55e] text-white dark:text-[#071a0e] border-[#0f3d24] dark:border-[#22c55e] shadow;
+  }
+  .inp {
+    @apply w-full border border-line rounded-xl px-3 py-2.5 text-sm bg-surface text-ink placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-forest/30 focus:border-forest transition-all;
+  }
+  .lbl {
+    @apply block text-[11px] font-bold uppercase tracking-wider text-muted mt-2.5 mb-1;
+  }
+  .ibtn {
+    @apply bg-surface/95 backdrop-blur-md border border-line text-ink rounded-xl h-9 min-w-[36px] px-2.5 grid place-items-center text-xs font-bold shadow-sm hover:bg-paper active:scale-95 transition-all cursor-pointer;
+  }
+  .num {
+    @apply font-mono tabular-nums;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Leaflet Price Badge & User Radar */
+.price-pin {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono), monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #ffffff;
+  color: #0f3d24;
+  border: 2px solid #16a34a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  transform: translate(-50%, -50%);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+.price-pin.hot {
+  border-color: #ef4444;
+}
+.price-pin.mid {
+  border-color: #d97706;
+}
+.price-pin.cold {
+  border-color: #3b82f6;
+}
+.price-pin.selected {
+  background: #0f3d24;
+  color: #ffffff;
+  transform: translate(-50%, -50%) scale(1.14);
+  z-index: 900 !important;
+}
+.price-pin .pin-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.me-wrap {
+  position: relative;
+  width: 18px;
+  height: 18px;
+}
+.me-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: #2563eb;
+  animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+.me-core {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #2563eb;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.5);
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.82) contrast(1.08) invert(0.92) hue-rotate(180deg);
 }

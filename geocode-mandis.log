@@ -1,0 +1,537 @@
+[2026-11-29T10:26:19.712Z] Starting Maharashtra mandi geocoding
+[2026-11-29T10:26:19.717Z] Mode: DRY RUN
+[2026-11-29T10:26:21.635Z] Found 5 mandi records to process
+[2026-11-29T10:26:21.637Z] [1/5] Searching: Amrawati(Frui & Veg. Market) (Amarawati, Maharashtra)
+[2026-11-29T10:26:21.639Z] Query: Amrawati(Frui & Veg. Market), Amarawati, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:23.440Z] Query: Amrawati(Frui & Veg. Market) APMC market yard, Amarawati, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:25.795Z] NOT FOUND: Amrawati(Frui & Veg. Market)
+[2026-11-29T10:26:25.797Z] [2/5] Searching: APMC Achalpur (Amarawati, Maharashtra)
+[2026-11-29T10:26:25.799Z] Query: APMC Achalpur, Amarawati, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:27.949Z] Query: APMC Achalpur APMC market yard, Amarawati, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:29.681Z] NOT FOUND: APMC Achalpur
+[2026-11-29T10:26:29.682Z] [3/5] Searching: APMC Akluj (Solapur, Maharashtra)
+[2026-11-29T10:26:29.683Z] Query: APMC Akluj, Solapur, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:31.837Z] MATCH: APMC Akluj => 17.8935101, 75.0121678 (Akluj APMC Marketyard, Tembhurni -Akluj Road, Sangram Nagar, Akluj, Malshiras, Solapur District, Maharashtra, 413101, India)
+[2026-11-29T10:26:31.840Z] [4/5] Searching: APMC Akola (Akola, Maharashtra)
+[2026-11-29T10:26:31.841Z] Query: APMC Akola, Akola, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:33.987Z] Query: APMC Akola APMC market yard, Akola, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:35.721Z] NOT FOUND: APMC Akola
+[2026-11-29T10:26:35.722Z] [5/5] Searching: APMC Alibagh (Raigad, Maharashtra)
+[2026-11-29T10:26:35.723Z] Query: APMC Alibagh, Raigad, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:37.367Z] Query: APMC Alibagh APMC market yard, Raigad, Maharashtra, Maharashtra, India
+[2026-11-29T10:26:38.897Z] NOT FOUND: APMC Alibagh
+[2026-11-29T10:26:38.898Z] --------------------------------
+[2026-11-29T10:26:38.899Z] GEOCODING SUMMARY
+[2026-11-29T10:26:38.900Z] Processed: 5
+[2026-11-29T10:26:38.901Z] Mapped: 1
+[2026-11-29T10:26:38.902Z] Not found: 4
+[2026-11-29T10:26:38.903Z] Failed: 0
+[2026-11-29T10:26:38.905Z] Mode: DRY RUN - DATABASE NOT UPDATED
+[2026-11-29T10:26:38.906Z] --------------------------------
+[2026-11-29T10:28:49.301Z] Starting Maharashtra mandi geocoding
+[2026-11-29T10:28:49.307Z] Mode: DRY RUN
+[2026-11-29T10:28:50.733Z] Found 5 mandi records to process
+[2026-11-29T10:28:50.735Z] [1/5] Searching: Amrawati(Frui & Veg. Market) (Amarawati, Maharashtra)
+[2026-11-29T10:28:50.736Z] Query: Amrawati(Frui & Veg. Market), Amarawati, Maharashtra, India
+[2026-11-29T10:28:52.543Z] Query: Amrawati(Frui & Veg. Market) APMC market yard, Amarawati, Maharashtra, India
+[2026-11-29T10:28:54.199Z] Query: Amrawati(Frui & Veg. Market), amarawati, Maharashtra, India
+[2026-11-29T10:28:55.719Z] Query: Amrawati(Frui & Veg. Market) market yard, amarawati, Maharashtra, India
+[2026-11-29T10:28:57.888Z] Query: Amrawati(Frui & Veg. Market), amravati, Maharashtra, India
+[2026-11-29T10:28:59.605Z] Query: Amrawati(Frui & Veg. Market) market yard, amravati, Maharashtra, India
+[2026-11-29T10:29:01.759Z] Query: Amrawati(Frui & Veg. Market), amrawati, Maharashtra, India
+[2026-11-29T10:29:03.385Z] Query: Amrawati(Frui & Veg. Market) market yard, amrawati, Maharashtra, India
+[2026-11-29T10:29:05.190Z] Query: Amrawati(Frui & Veg. Market), amaravati, Maharashtra, India
+[2026-11-29T10:29:07.288Z] Query: Amrawati(Frui & Veg. Market) market yard, amaravati, Maharashtra, India
+[2026-11-29T10:29:09.540Z] NOT FOUND: Amrawati(Frui & Veg. Market)
+[2026-11-29T10:29:09.542Z] [2/5] Searching: APMC Achalpur (Amarawati, Maharashtra)
+[2026-11-29T10:29:09.543Z] Query: APMC Achalpur, Amarawati, Maharashtra, India
+[2026-11-29T10:29:10.998Z] Query: APMC Achalpur APMC market yard, Amarawati, Maharashtra, India
+[2026-11-29T10:29:12.516Z] Query: APMC Achalpur, amarawati, Maharashtra, India
+[2026-11-29T10:29:14.763Z] Query: APMC Achalpur market yard, amarawati, Maharashtra, India
+[2026-11-29T10:29:16.402Z] Query: APMC Achalpur, amravati, Maharashtra, India
+[2026-11-29T10:29:17.935Z] Query: APMC Achalpur market yard, amravati, Maharashtra, India
+[2026-11-29T10:29:19.484Z] Query: APMC Achalpur, amrawati, Maharashtra, India
+[2026-11-29T10:29:20.997Z] Query: APMC Achalpur market yard, amrawati, Maharashtra, India
+[2026-11-29T10:29:22.748Z] Query: APMC Achalpur, amaravati, Maharashtra, India
+[2026-11-29T10:29:24.285Z] Query: APMC Achalpur market yard, amaravati, Maharashtra, India
+[2026-11-29T10:29:25.928Z] NOT FOUND: APMC Achalpur
+[2026-11-29T10:29:25.929Z] [3/5] Searching: APMC Akluj (Solapur, Maharashtra)
+[2026-11-29T10:29:25.930Z] Query: APMC Akluj, Solapur, Maharashtra, India
+[2026-11-29T10:29:28.072Z] MATCH: APMC Akluj => 17.8935101, 75.0121678 (Akluj APMC Marketyard, Tembhurni -Akluj Road, Sangram Nagar, Akluj, Malshiras, Solapur District, Maharashtra, 413101, India)
+[2026-11-29T10:29:28.074Z] [4/5] Searching: APMC Akola (Akola, Maharashtra)
+[2026-11-29T10:29:28.075Z] Query: APMC Akola, Akola, Maharashtra, India
+[2026-11-29T10:29:30.841Z] Query: APMC Akola APMC market yard, Akola, Maharashtra, India
+[2026-11-29T10:29:32.277Z] Query: APMC Akola, akola, Maharashtra, India
+[2026-11-29T10:29:34.023Z] Query: APMC Akola market yard, akola, Maharashtra, India
+[2026-11-29T10:29:36.165Z] NOT FOUND: APMC Akola
+[2026-11-29T10:29:36.167Z] [5/5] Searching: APMC Alibagh (Raigad, Maharashtra)
+[2026-11-29T10:29:36.167Z] Query: APMC Alibagh, Raigad, Maharashtra, India
+[2026-11-29T10:29:38.317Z] Query: APMC Alibagh APMC market yard, Raigad, Maharashtra, India
+[2026-11-29T10:29:39.749Z] Query: APMC Alibagh, raigad, Maharashtra, India
+[2026-11-29T10:29:41.388Z] Query: APMC Alibagh market yard, raigad, Maharashtra, India
+[2026-11-29T10:29:43.129Z] Query: APMC Alibagh, raigarh, Maharashtra, India
+[2026-11-29T10:29:44.806Z] Query: APMC Alibagh market yard, raigarh, Maharashtra, India
+[2026-11-29T10:29:46.188Z] NOT FOUND: APMC Alibagh
+[2026-11-29T10:29:46.189Z] --------------------------------
+[2026-11-29T10:29:46.190Z] GEOCODING SUMMARY
+[2026-11-29T10:29:46.191Z] Processed: 5
+[2026-11-29T10:29:46.192Z] Mapped: 1
+[2026-11-29T10:29:46.193Z] Not found: 4
+[2026-11-29T10:29:46.194Z] Failed: 0
+[2026-11-29T10:29:46.195Z] Mode: DRY RUN - DATABASE NOT UPDATED
+[2026-11-29T10:29:46.195Z] --------------------------------
+[2026-11-29T10:33:23.386Z] Starting geocoding. Mode: DRY RUN
+[2026-11-29T10:33:25.063Z] Pending mandis: 5
+[2026-11-29T10:33:25.064Z] [1/5] Amrawati(Frui & Veg. Market)
+[2026-11-29T10:33:25.065Z] Exact search: Amrawati(Frui & Veg. Market), Amarawati, Maharashtra, India
+[2026-11-29T10:33:26.789Z] Town fallback: Amravati, Amarawati, Maharashtra, India
+[2026-11-29T10:33:28.420Z] NOT FOUND: Amrawati(Frui & Veg. Market)
+[2026-11-29T10:33:28.422Z] [2/5] APMC Achalpur
+[2026-11-29T10:33:28.423Z] Exact search: APMC Achalpur, Amarawati, Maharashtra, India
+[2026-11-29T10:33:29.958Z] Town fallback: achalpur, Amarawati, Maharashtra, India
+[2026-11-29T10:33:31.600Z] NOT FOUND: APMC Achalpur
+[2026-11-29T10:33:31.601Z] [3/5] APMC Akluj
+[2026-11-29T10:33:31.603Z] Exact search: APMC Akluj, Solapur, Maharashtra, India
+[2026-11-29T10:33:32.923Z] EXACT: APMC Akluj => 17.8935101, 75.0121678
+[2026-11-29T10:33:32.924Z] OSM location: Akluj APMC Marketyard, Tembhurni -Akluj Road, Sangram Nagar, Akluj, Malshiras, Solapur District, Maharashtra, 413101, India
+[2026-11-29T10:33:32.926Z] [4/5] APMC Akola
+[2026-11-29T10:33:32.927Z] Exact search: APMC Akola, Akola, Maharashtra, India
+[2026-11-29T10:33:34.155Z] Town fallback: akola, Akola, Maharashtra, India
+[2026-11-29T10:33:35.902Z] APPROXIMATE: APMC Akola => 20.7116604, 77.002632
+[2026-11-29T10:33:35.904Z] OSM location: Akola, Akola District, Maharashtra, 444001, India
+[2026-11-29T10:33:35.905Z] [5/5] APMC Alibagh
+[2026-11-29T10:33:35.906Z] Exact search: APMC Alibagh, Raigad, Maharashtra, India
+[2026-11-29T10:33:37.112Z] Town fallback: Alibag, Raigad, Maharashtra, India
+[2026-11-29T10:33:38.561Z] NOT FOUND: APMC Alibagh
+[2026-11-29T10:33:38.562Z] ========== SUMMARY ==========
+[2026-11-29T10:33:38.564Z] Processed: 5
+[2026-11-29T10:33:38.565Z] Exact: 1
+[2026-11-29T10:33:38.566Z] Approximate: 1
+[2026-11-29T10:33:38.568Z] Not found: 3
+[2026-11-29T10:33:38.570Z] Failed: 0
+[2026-11-29T10:33:38.572Z] Mode: DRY RUN
+[2026-11-29T10:33:38.574Z] ==============================
+[2026-11-29T10:34:48.276Z] Starting geocoding. Mode: LIVE
+[2026-11-29T10:34:49.251Z] Pending mandis: 94
+[2026-11-29T10:34:49.252Z] [1/94] Amrawati(Frui & Veg. Market)
+[2026-11-29T10:34:49.253Z] Exact search: Amrawati(Frui & Veg. Market), Amarawati, Maharashtra, India
+[2026-11-29T10:34:50.750Z] Town fallback: Amravati, Amarawati, Maharashtra, India
+[2026-11-29T10:34:51.971Z] NOT FOUND: Amrawati(Frui & Veg. Market)
+[2026-11-29T10:34:51.974Z] [2/94] APMC Achalpur
+[2026-11-29T10:34:51.975Z] Exact search: APMC Achalpur, Amarawati, Maharashtra, India
+[2026-11-29T10:34:53.206Z] Town fallback: achalpur, Amarawati, Maharashtra, India
+[2026-11-29T10:34:54.438Z] NOT FOUND: APMC Achalpur
+[2026-11-29T10:34:54.440Z] [3/94] APMC Akluj
+[2026-11-29T10:34:54.441Z] Exact search: APMC Akluj, Solapur, Maharashtra, India
+[2026-11-29T10:34:55.670Z] EXACT: APMC Akluj => 17.8935101, 75.0121678
+[2026-11-29T10:34:55.671Z] OSM location: Akluj APMC Marketyard, Tembhurni -Akluj Road, Sangram Nagar, Akluj, Malshiras, Solapur District, Maharashtra, 413101, India
+[2026-11-29T10:34:56.604Z] [4/94] APMC Akola
+[2026-11-29T10:34:56.606Z] Exact search: APMC Akola, Akola, Maharashtra, India
+[2026-11-29T10:34:57.817Z] Town fallback: akola, Akola, Maharashtra, India
+[2026-11-29T10:34:59.047Z] APPROXIMATE: APMC Akola => 20.7116604, 77.002632
+[2026-11-29T10:34:59.048Z] OSM location: Akola, Akola District, Maharashtra, 444001, India
+[2026-11-29T10:34:59.368Z] [5/94] APMC Alibagh
+[2026-11-29T10:34:59.369Z] Exact search: APMC Alibagh, Raigad, Maharashtra, India
+[2026-11-29T10:35:00.600Z] Town fallback: Alibag, Raigad, Maharashtra, India
+[2026-11-29T10:35:01.802Z] NOT FOUND: APMC Alibagh
+[2026-11-29T10:35:01.805Z] [6/94] APMC Amalner
+[2026-11-29T10:35:01.807Z] Exact search: APMC Amalner, Jalgaon, Maharashtra, India
+[2026-11-29T10:35:03.442Z] Town fallback: amalner, Jalgaon, Maharashtra, India
+[2026-11-29T10:35:05.596Z] APPROXIMATE: APMC Amalner => 21.0400032, 75.0703748
+[2026-11-29T10:35:05.598Z] OSM location: Amalner, Jalgaon District, Maharashtra, 425400, India
+[2026-11-29T10:35:06.553Z] [7/94] APMC Amarawati
+[2026-11-29T10:35:06.555Z] Exact search: APMC Amarawati, Amarawati, Maharashtra, India
+[2026-11-29T10:35:08.257Z] Town fallback: Amravati, Amarawati, Maharashtra, India
+[2026-11-29T10:35:09.493Z] NOT FOUND: APMC Amarawati
+[2026-11-29T10:35:09.495Z] [8/94] APMC Ambad (Vadigodri)
+[2026-11-29T10:35:09.496Z] Exact search: APMC Ambad (Vadigodri), Jalna, Maharashtra, India
+[2026-11-29T10:35:11.123Z] Town fallback: ambad vadigodri, Jalna, Maharashtra, India
+[2026-11-29T10:35:13.283Z] NOT FOUND: APMC Ambad (Vadigodri)
+[2026-11-29T10:35:13.286Z] [9/94] APMC Ambejogai
+[2026-11-29T10:35:13.287Z] Exact search: APMC Ambejogai, Beed, Maharashtra, India
+[2026-11-29T10:35:15.422Z] Town fallback: ambejogai, Beed, Maharashtra, India
+[2026-11-29T10:35:17.677Z] NOT FOUND: APMC Ambejogai
+[2026-11-29T10:35:17.679Z] [10/94] APMC Anajngaon
+[2026-11-29T10:35:17.681Z] Exact search: APMC Anajngaon, Amarawati, Maharashtra, India
+[2026-11-29T10:35:19.941Z] Town fallback: anajngaon, Amarawati, Maharashtra, India
+[2026-11-29T10:35:22.078Z] NOT FOUND: APMC Anajngaon
+[2026-11-29T10:35:22.080Z] [11/94] APMC Barshi
+[2026-11-29T10:35:22.081Z] Exact search: APMC Barshi, Solapur, Maharashtra, India
+[2026-11-29T10:35:23.524Z] Town fallback: barshi, Solapur, Maharashtra, India
+[2026-11-29T10:35:25.264Z] APPROXIMATE: APMC Barshi => 18.2341108, 75.6875109
+[2026-11-29T10:35:25.266Z] OSM location: Barshi, Solapur District, Maharashtra, 413400, India
+[2026-11-29T10:35:26.306Z] [12/94] APMC Beed
+[2026-11-29T10:35:26.307Z] Exact search: APMC Beed, Beed, Maharashtra, India
+[2026-11-29T10:35:28.014Z] Town fallback: beed, Beed, Maharashtra, India
+[2026-11-29T10:35:29.862Z] APPROXIMATE: APMC Beed => 18.9904059, 75.7542291
+[2026-11-29T10:35:29.864Z] OSM location: Beed, Beed District, Maharashtra, 431122, India
+[2026-11-29T10:35:30.189Z] [13/94] APMC Bhandara
+[2026-11-29T10:35:30.190Z] Exact search: APMC Bhandara, Bhandara, Maharashtra, India
+[2026-11-29T10:35:31.601Z] Town fallback: bhandara, Bhandara, Maharashtra, India
+[2026-11-29T10:35:33.350Z] NOT FOUND: APMC Bhandara
+[2026-11-29T10:35:33.352Z] [14/94] APMC BHOKARDAN
+[2026-11-29T10:35:33.353Z] Exact search: APMC BHOKARDAN, Jalna, Maharashtra, India
+[2026-11-29T10:35:35.491Z] Town fallback: bhokardan, Jalna, Maharashtra, India
+[2026-11-29T10:35:36.939Z] APPROXIMATE: APMC BHOKARDAN => 20.2569753, 75.7702635
+[2026-11-29T10:35:36.940Z] OSM location: Bhokardan, Jalna District, Maharashtra, 431114, India
+[2026-11-29T10:35:38.183Z] [15/94] APMC Bhoom
+[2026-11-29T10:35:38.185Z] Exact search: APMC Bhoom, Dharashiv, Maharashtra, India
+[2026-11-29T10:35:40.007Z] Town fallback: bhoom, Dharashiv, Maharashtra, India
+[2026-11-29T10:35:41.741Z] APPROXIMATE: APMC Bhoom => 18.4596302, 75.6598088
+[2026-11-29T10:35:41.742Z] OSM location: Bhoom, Bhum, Dharashiv District, Maharashtra, 413504, India
+[2026-11-29T10:35:42.478Z] [16/94] APMC Bhusaval
+[2026-11-29T10:35:42.479Z] Exact search: APMC Bhusaval, Jalgaon, Maharashtra, India
+[2026-11-29T10:35:43.996Z] Town fallback: bhusaval, Jalgaon, Maharashtra, India
+[2026-11-29T10:35:46.250Z] NOT FOUND: APMC Bhusaval
+[2026-11-29T10:35:46.252Z] [17/94] APMC Chandwad
+[2026-11-29T10:35:46.254Z] Exact search: APMC Chandwad, Nashik, Maharashtra, India
+[2026-11-29T10:35:47.879Z] Town fallback: chandwad, Nashik, Maharashtra, India
+[2026-11-29T10:35:49.634Z] NOT FOUND: APMC Chandwad
+[2026-11-29T10:35:49.636Z] [18/94] APMC Chattrapati Sambhajinagar
+[2026-11-29T10:35:49.637Z] Exact search: APMC Chattrapati Sambhajinagar, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:35:51.791Z] Town fallback: chattrapati sambhajinagar, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:35:53.208Z] NOT FOUND: APMC Chattrapati Sambhajinagar
+[2026-11-29T10:35:53.211Z] [19/94] APMC Deoulgaon Raja
+[2026-11-29T10:35:53.212Z] Exact search: APMC Deoulgaon Raja, Buldhana, Maharashtra, India
+[2026-11-29T10:35:55.061Z] Town fallback: deoulgaon raja, Buldhana, Maharashtra, India
+[2026-11-29T10:35:57.209Z] NOT FOUND: APMC Deoulgaon Raja
+[2026-11-29T10:35:57.211Z] [20/94] APMC Dharashiv
+[2026-11-29T10:35:57.212Z] Exact search: APMC Dharashiv, Dharashiv, Maharashtra, India
+[2026-11-29T10:35:58.634Z] Town fallback: dharashiv, Dharashiv, Maharashtra, India
+[2026-11-29T10:36:00.386Z] APPROXIMATE: APMC Dharashiv => 18.1853567, 76.0420253
+[2026-11-29T10:36:00.388Z] OSM location: Dharashiv, Dharashiv District, Maharashtra, 413500, India
+[2026-11-29T10:36:01.628Z] [21/94] APMC Gangapur
+[2026-11-29T10:36:01.629Z] Exact search: APMC Gangapur, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:36:03.255Z] Town fallback: gangapur, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:36:04.685Z] NOT FOUND: APMC Gangapur
+[2026-11-29T10:36:04.689Z] [22/94] APMC Gevrai
+[2026-11-29T10:36:04.690Z] Exact search: APMC Gevrai, Beed, Maharashtra, India
+[2026-11-29T10:36:06.419Z] Town fallback: gevrai, Beed, Maharashtra, India
+[2026-11-29T10:36:08.565Z] NOT FOUND: APMC Gevrai
+[2026-11-29T10:36:08.567Z] [23/94] APMC Hinganghat
+[2026-11-29T10:36:08.568Z] Exact search: APMC Hinganghat, Wardha, Maharashtra, India
+[2026-11-29T10:36:10.219Z] EXACT: APMC Hinganghat => 20.5340174, 78.8327986
+[2026-11-29T10:36:10.220Z] OSM location: APMC Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India
+[2026-11-29T10:36:11.152Z] [24/94] APMC Islampur
+[2026-11-29T10:36:11.153Z] Exact search: APMC Islampur, Sangli, Maharashtra, India
+[2026-11-29T10:36:12.689Z] Town fallback: islampur, Sangli, Maharashtra, India
+[2026-11-29T10:36:14.520Z] NOT FOUND: APMC Islampur
+[2026-11-29T10:36:14.523Z] [25/94] APMC Jalana
+[2026-11-29T10:36:14.525Z] Exact search: APMC Jalana, Jalna, Maharashtra, India
+[2026-11-29T10:36:16.264Z] Town fallback: jalana, Jalna, Maharashtra, India
+[2026-11-29T10:36:17.699Z] NOT FOUND: APMC Jalana
+[2026-11-29T10:36:17.702Z] [26/94] APMC Jalgaon
+[2026-11-29T10:36:17.703Z] Exact search: APMC Jalgaon, Jalgaon, Maharashtra, India
+[2026-11-29T10:36:19.321Z] EXACT: APMC Jalgaon => 19.9037754, 75.3640888
+[2026-11-29T10:36:19.322Z] OSM location: APMC Wholesale Market, Jalgaon Road, N-2 Cidco, Harsul, Chhatrapati Sambhajinagar, Chhatrapati Sambhajinagar District, Maharashtra, 431002, India
+[2026-11-29T10:36:20.573Z] [27/94] APMC Jamkhed
+[2026-11-29T10:36:20.574Z] Exact search: APMC Jamkhed, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:36:22.008Z] Town fallback: jamkhed, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:36:23.761Z] APPROXIMATE: APMC Jamkhed => 18.7362095, 75.3120538
+[2026-11-29T10:36:23.762Z] OSM location: Jamkhed, Ahilyanagar District, Maharashtra, 413200, India
+[2026-11-29T10:36:24.398Z] [28/94] APMC Kalmeshwar
+[2026-11-29T10:36:24.400Z] Exact search: APMC Kalmeshwar, Nagpur, Maharashtra, India
+[2026-11-29T10:36:25.795Z] Town fallback: kalmeshwar, Nagpur, Maharashtra, India
+[2026-11-29T10:36:27.517Z] APPROXIMATE: APMC Kalmeshwar => 21.2374393, 78.9081689
+[2026-11-29T10:36:27.518Z] OSM location: Kalmeshwar, Kalameshwar, Nagpur, Maharashtra, 441501, India
+[2026-11-29T10:36:28.260Z] [29/94] APMC Kamthi
+[2026-11-29T10:36:28.262Z] Exact search: APMC Kamthi, Nagpur, Maharashtra, India
+[2026-11-29T10:36:30.134Z] Town fallback: kamthi, Nagpur, Maharashtra, India
+[2026-11-29T10:36:31.512Z] APPROXIMATE: APMC Kamthi => 21.3780282, 78.8556576
+[2026-11-29T10:36:31.513Z] OSM location: Kamthi, Kalameshwar, Nagpur, Maharashtra, India
+[2026-11-29T10:36:32.165Z] [30/94] APMC Khamgaon
+[2026-11-29T10:36:32.166Z] Exact search: APMC Khamgaon, Buldhana, Maharashtra, India
+[2026-11-29T10:36:33.682Z] Town fallback: khamgaon, Buldhana, Maharashtra, India
+[2026-11-29T10:36:35.454Z] APPROXIMATE: APMC Khamgaon => 20.7053471, 76.5669716
+[2026-11-29T10:36:35.455Z] OSM location: Khamgaon, Buldhana District, Maharashtra, 444300, India
+[2026-11-29T10:36:36.049Z] [31/94] APMC Kolhapur
+[2026-11-29T10:36:36.049Z] Exact search: APMC Kolhapur, Kolhapur, Maharashtra, India
+[2026-11-29T10:36:37.983Z] Town fallback: kolhapur, Kolhapur, Maharashtra, India
+[2026-11-29T10:36:39.627Z] APPROXIMATE: APMC Kolhapur => 16.7028412, 74.2405329
+[2026-11-29T10:36:39.628Z] OSM location: Kolhapur, Karvir, Kolhapur District, Maharashtra, 416003, India
+[2026-11-29T10:36:39.981Z] [32/94] APMC Kopargaon
+[2026-11-29T10:36:39.982Z] Exact search: APMC Kopargaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:36:41.469Z] Town fallback: kopargaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:36:43.014Z] APPROXIMATE: APMC Kopargaon => 19.885, 74.4762
+[2026-11-29T10:36:43.016Z] OSM location: Kopargaon, Ahilyanagar District, Maharashtra, 423601, India
+[2026-11-29T10:36:43.620Z] [33/94] APMC Loha
+[2026-11-29T10:36:43.621Z] Exact search: APMC Loha, Nanded, Maharashtra, India
+[2026-11-29T10:36:46.087Z] Town fallback: loha, Nanded, Maharashtra, India
+[2026-11-29T10:36:47.912Z] APPROXIMATE: APMC Loha => 18.956788, 77.1243154
+[2026-11-29T10:36:47.914Z] OSM location: Loha, Nanded District, Maharashtra, 431708, India
+[2026-11-29T10:36:48.989Z] [34/94] APMC Majalgaon
+[2026-11-29T10:36:48.990Z] Exact search: APMC Majalgaon, Beed, Maharashtra, India
+[2026-11-29T10:36:50.476Z] Town fallback: majalgaon, Beed, Maharashtra, India
+[2026-11-29T10:36:52.836Z] NOT FOUND: APMC Majalgaon
+[2026-11-29T10:36:52.838Z] [35/94] APMC Malegaon
+[2026-11-29T10:36:52.839Z] Exact search: APMC Malegaon, Nashik, Maharashtra, India
+[2026-11-29T10:36:54.561Z] Town fallback: malegaon, Nashik, Maharashtra, India
+[2026-11-29T10:36:56.559Z] APPROXIMATE: APMC Malegaon => 20.5576062, 74.5246514
+[2026-11-29T10:36:56.561Z] OSM location: Malegaon, Malegaon Taluka, Nashik District, Maharashtra, 423200, India
+[2026-11-29T10:36:57.579Z] [36/94] APMC Malkapur
+[2026-11-29T10:36:57.580Z] Exact search: APMC Malkapur, Buldhana, Maharashtra, India
+[2026-11-29T10:36:59.007Z] Town fallback: malkapur, Buldhana, Maharashtra, India
+[2026-11-29T10:37:00.511Z] APPROXIMATE: APMC Malkapur => 20.8875432, 76.1984229
+[2026-11-29T10:37:00.512Z] OSM location: Malkapur, Buldhana District, Maharashtra, 443100, India
+[2026-11-29T10:37:01.238Z] [37/94] APMC Mangal Wedha
+[2026-11-29T10:37:01.239Z] Exact search: APMC Mangal Wedha, Solapur, Maharashtra, India
+[2026-11-29T10:37:03.361Z] Town fallback: mangal wedha, Solapur, Maharashtra, India
+[2026-11-29T10:37:05.215Z] NOT FOUND: APMC Mangal Wedha
+[2026-11-29T10:37:05.217Z] [38/94] APMC Mangaon
+[2026-11-29T10:37:05.218Z] Exact search: APMC Mangaon, Raigad, Maharashtra, India
+[2026-11-29T10:37:06.743Z] Town fallback: mangaon, Raigad, Maharashtra, India
+[2026-11-29T10:37:08.487Z] APPROXIMATE: APMC Mangaon => 18.2381652, 73.2820797
+[2026-11-29T10:37:08.488Z] OSM location: Mangaon, Mangaon Taluka, Raigad, Maharashtra, 402104, India
+[2026-11-29T10:37:09.268Z] [39/94] APMC Manmad
+[2026-11-29T10:37:09.269Z] Exact search: APMC Manmad, Nashik, Maharashtra, India
+[2026-11-29T10:37:11.459Z] Town fallback: manmad, Nashik, Maharashtra, India
+[2026-11-29T10:37:13.622Z] APPROXIMATE: APMC Manmad => 20.2519828, 74.4392286
+[2026-11-29T10:37:13.624Z] OSM location: Manmad, Nandgaon Taluka, Nashik District, Maharashtra, 423104, India
+[2026-11-29T10:37:14.648Z] [40/94] APMC Mehekar
+[2026-11-29T10:37:14.649Z] Exact search: APMC Mehekar, Buldhana, Maharashtra, India
+[2026-11-29T10:37:16.901Z] Town fallback: mehekar, Buldhana, Maharashtra, India
+[2026-11-29T10:37:19.073Z] NOT FOUND: APMC Mehekar
+[2026-11-29T10:37:19.075Z] [41/94] APMC Murtizapur
+[2026-11-29T10:37:19.076Z] Exact search: APMC Murtizapur, Akola, Maharashtra, India
+[2026-11-29T10:37:20.795Z] Town fallback: murtizapur, Akola, Maharashtra, India
+[2026-11-29T10:37:23.149Z] NOT FOUND: APMC Murtizapur
+[2026-11-29T10:37:23.151Z] [42/94] APMC Murud
+[2026-11-29T10:37:23.152Z] Exact search: APMC Murud, Raigad, Maharashtra, India
+[2026-11-29T10:37:24.663Z] Town fallback: murud, Raigad, Maharashtra, India
+[2026-11-29T10:37:26.108Z] APPROXIMATE: APMC Murud => 18.3220393, 72.9604835
+[2026-11-29T10:37:26.110Z] OSM location: Murud, Murud Taluka, Raigad, Maharashtra, 402400, India
+[2026-11-29T10:37:27.666Z] [43/94] APMC Nagpur
+[2026-11-29T10:37:27.667Z] Exact search: APMC Nagpur, Nagpur, Maharashtra, India
+[2026-11-29T10:37:29.390Z] EXACT: APMC Nagpur => 20.5340174, 78.8327986
+[2026-11-29T10:37:29.391Z] OSM location: APMC Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India
+[2026-11-29T10:37:30.005Z] [44/94] APMC Nandura
+[2026-11-29T10:37:30.007Z] Exact search: APMC Nandura, Buldhana, Maharashtra, India
+[2026-11-29T10:37:31.410Z] Town fallback: nandura, Buldhana, Maharashtra, India
+[2026-11-29T10:37:33.169Z] APPROXIMATE: APMC Nandura => 20.8334751, 76.4598325
+[2026-11-29T10:37:33.170Z] OSM location: Nandura, Buldhana District, Maharashtra, 443404, India
+[2026-11-29T10:37:33.793Z] [45/94] APMC Nasik
+[2026-11-29T10:37:33.794Z] Exact search: APMC Nasik, Nashik, Maharashtra, India
+[2026-11-29T10:37:35.202Z] Town fallback: nasik, Nashik, Maharashtra, India
+[2026-11-29T10:37:36.954Z] NOT FOUND: APMC Nasik
+[2026-11-29T10:37:36.958Z] [46/94] APMC Navapur
+[2026-11-29T10:37:36.959Z] Exact search: APMC Navapur, Nandurbar, Maharashtra, India
+[2026-11-29T10:37:38.583Z] Town fallback: navapur, Nandurbar, Maharashtra, India
+[2026-11-29T10:37:40.026Z] APPROXIMATE: APMC Navapur => 21.1599, 73.7941
+[2026-11-29T10:37:40.027Z] OSM location: Navapur, Navapur Taluka, Nandurbar, Maharashtra, 425418, India
+[2026-11-29T10:37:41.171Z] [47/94] APMC Pachora
+[2026-11-29T10:37:41.172Z] Exact search: APMC Pachora, Jalgaon, Maharashtra, India
+[2026-11-29T10:37:42.889Z] Town fallback: pachora, Jalgaon, Maharashtra, India
+[2026-11-29T10:37:45.067Z] APPROXIMATE: APMC Pachora => 20.667858, 75.3505158
+[2026-11-29T10:37:45.068Z] OSM location: Pachora, Jalgaon District, Maharashtra, 424200, India
+[2026-11-29T10:37:45.677Z] [48/94] APMC Paithan
+[2026-11-29T10:37:45.678Z] Exact search: APMC Paithan, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:37:47.397Z] Town fallback: paithan, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:37:49.137Z] NOT FOUND: APMC Paithan
+[2026-11-29T10:37:49.140Z] [49/94] APMC Pandharpur
+[2026-11-29T10:37:49.141Z] Exact search: APMC Pandharpur, Solapur, Maharashtra, India
+[2026-11-29T10:37:50.776Z] Town fallback: pandharpur, Solapur, Maharashtra, India
+[2026-11-29T10:37:52.333Z] APPROXIMATE: APMC Pandharpur => 17.676884, 75.3326966
+[2026-11-29T10:37:52.335Z] OSM location: Pandharpur, Solapur District, Maharashtra, 413300, India
+[2026-11-29T10:37:53.276Z] [50/94] APMC Panvel
+[2026-11-29T10:37:53.277Z] Exact search: APMC Panvel, Raigad, Maharashtra, India
+[2026-11-29T10:37:55.415Z] Town fallback: panvel, Raigad, Maharashtra, India
+[2026-11-29T10:37:57.040Z] NOT FOUND: APMC Panvel
+[2026-11-29T10:37:57.042Z] [51/94] APMC Paranda
+[2026-11-29T10:37:57.043Z] Exact search: APMC Paranda, Dharashiv, Maharashtra, India
+[2026-11-29T10:37:59.213Z] Town fallback: paranda, Dharashiv, Maharashtra, India
+[2026-11-29T10:38:01.030Z] APPROXIMATE: APMC Paranda => 18.2683477, 75.4507536
+[2026-11-29T10:38:01.031Z] OSM location: Paranda, Dharashiv District, Maharashtra, 413502, India
+[2026-11-29T10:38:01.561Z] [52/94] APMC Parbhani
+[2026-11-29T10:38:01.562Z] Exact search: APMC Parbhani, Parbhani, Maharashtra, India
+[2026-11-29T10:38:03.003Z] Town fallback: parbhani, Parbhani, Maharashtra, India
+[2026-11-29T10:38:04.412Z] APPROXIMATE: APMC Parbhani => 19.262469, 76.7718
+[2026-11-29T10:38:04.413Z] OSM location: Parbhani, Parbhani District, Maharashtra, 431400, India
+[2026-11-29T10:38:04.732Z] [53/94] APMC Pathari
+[2026-11-29T10:38:04.733Z] Exact search: APMC Pathari, Parbhani, Maharashtra, India
+[2026-11-29T10:38:07.055Z] Town fallback: pathari, Parbhani, Maharashtra, India
+[2026-11-29T10:38:08.604Z] NOT FOUND: APMC Pathari
+[2026-11-29T10:38:08.606Z] [54/94] APMC Pimpalgaon Baswant
+[2026-11-29T10:38:08.607Z] Exact search: APMC Pimpalgaon Baswant, Nashik, Maharashtra, India
+[2026-11-29T10:38:10.349Z] Town fallback: pimpalgaon baswant, Nashik, Maharashtra, India
+[2026-11-29T10:38:11.792Z] NOT FOUND: APMC Pimpalgaon Baswant
+[2026-11-29T10:38:11.794Z] [55/94] APMC Pune
+[2026-11-29T10:38:11.796Z] Exact search: APMC Pune, Pune, Maharashtra, India
+[2026-11-29T10:38:13.640Z] EXACT: APMC Pune => 18.1468199, 74.5842565
+[2026-11-29T10:38:13.641Z] OSM location: APMC Petrol Pump, SH221, Desai Estate, Amrai, Baramati, Pune District, Maharashtra, 413102, India
+[2026-11-29T10:38:14.452Z] [56/94] APMC Rahata
+[2026-11-29T10:38:14.453Z] Exact search: APMC Rahata, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:16.075Z] Town fallback: rahata, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:17.912Z] APPROXIMATE: APMC Rahata => 19.7170595, 74.4799561
+[2026-11-29T10:38:17.914Z] OSM location: Rahata, Rahta, Ahilyanagar District, Maharashtra, 423107, India
+[2026-11-29T10:38:18.244Z] [57/94] APMC Rahuri
+[2026-11-29T10:38:18.246Z] Exact search: APMC Rahuri, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:19.761Z] Town fallback: rahuri, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:21.324Z] APPROXIMATE: APMC Rahuri => 19.3891776, 74.6499061
+[2026-11-29T10:38:21.326Z] OSM location: Rahuri, Ahilyanagar District, Maharashtra, 413705, India
+[2026-11-29T10:38:21.612Z] [58/94] APMC Ramtek
+[2026-11-29T10:38:21.614Z] Exact search: APMC Ramtek, Nagpur, Maharashtra, India
+[2026-11-29T10:38:23.032Z] Town fallback: ramtek, Nagpur, Maharashtra, India
+[2026-11-29T10:38:24.681Z] NOT FOUND: APMC Ramtek
+[2026-11-29T10:38:24.684Z] [59/94] APMC Sangamner
+[2026-11-29T10:38:24.685Z] Exact search: APMC Sangamner, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:26.092Z] Town fallback: sangamner, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:28.254Z] APPROXIMATE: APMC Sangamner => 19.5663367, 74.2112649
+[2026-11-29T10:38:28.255Z] OSM location: Sangamner, Ahilyanagar District, Maharashtra, 422605, India
+[2026-11-29T10:38:28.887Z] [60/94] APMC Sangli
+[2026-11-29T10:38:28.887Z] Exact search: APMC Sangli, Sangli, Maharashtra, India
+[2026-11-29T10:38:30.617Z] Town fallback: sangli, Sangli, Maharashtra, India
+[2026-11-29T10:38:32.139Z] APPROXIMATE: APMC Sangli => 16.8502534, 74.5948885
+[2026-11-29T10:38:32.140Z] OSM location: Sangli, Miraj, Sangli District, Maharashtra, 416416, India
+[2026-11-29T10:38:32.467Z] [61/94] APMC Shevgaon
+[2026-11-29T10:38:32.468Z] Exact search: APMC Shevgaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:34.081Z] Town fallback: shevgaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:35.833Z] APPROXIMATE: APMC Shevgaon => 19.3543392, 75.2222307
+[2026-11-29T10:38:35.834Z] OSM location: Shevgaon, Ahilyanagar District, Maharashtra, 414502, India
+[2026-11-29T10:38:36.463Z] [62/94] APMC Shirpur
+[2026-11-29T10:38:36.464Z] Exact search: APMC Shirpur, Dhule, Maharashtra, India
+[2026-11-29T10:38:38.077Z] Town fallback: shirpur, Dhule, Maharashtra, India
+[2026-11-29T10:38:39.716Z] APPROXIMATE: APMC Shirpur => 21.3527715, 74.8841836
+[2026-11-29T10:38:39.718Z] OSM location: Shirpur, Shirpur Taluka, Dhule District, Maharashtra, 425405, India
+[2026-11-29T10:38:40.046Z] [63/94] APMC Shirur
+[2026-11-29T10:38:40.047Z] Exact search: APMC Shirur, Pune, Maharashtra, India
+[2026-11-29T10:38:41.670Z] Town fallback: shirur, Pune, Maharashtra, India
+[2026-11-29T10:38:43.815Z] APPROXIMATE: APMC Shirur => 18.8265886, 74.3725252
+[2026-11-29T10:38:43.817Z] OSM location: Shirur, Pune District, Maharashtra, 413249, India
+[2026-11-29T10:38:44.141Z] [64/94] APMC Shrirampur
+[2026-11-29T10:38:44.142Z] Exact search: APMC Shrirampur, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:45.658Z] Town fallback: shrirampur, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:38:47.201Z] APPROXIMATE: APMC Shrirampur => 19.6199708, 74.6546944
+[2026-11-29T10:38:47.202Z] OSM location: Shrirampur, Ahilyanagar District, Maharashtra, 413700, India
+[2026-11-29T10:38:47.530Z] [65/94] APMC Solapur
+[2026-11-29T10:38:47.531Z] Exact search: APMC Solapur, Solapur, Maharashtra, India
+[2026-11-29T10:38:49.244Z] EXACT: APMC Solapur => 17.6799325, 75.927467
+[2026-11-29T10:38:49.246Z] OSM location: Solapur APMC Market Yard, Mumbai Highway, Shelgi, Solapur, Solapur North, Solapur District, Maharashtra, 413001, India
+[2026-11-29T10:38:49.876Z] [66/94] APMC Telhara
+[2026-11-29T10:38:49.878Z] Exact search: APMC Telhara, Akola, Maharashtra, India
+[2026-11-29T10:38:51.290Z] Town fallback: telhara, Akola, Maharashtra, India
+[2026-11-29T10:38:52.728Z] APPROXIMATE: APMC Telhara => 21.0270087, 76.8454133
+[2026-11-29T10:38:52.730Z] OSM location: Telhara, Akola District, Maharashtra, 444108, India
+[2026-11-29T10:38:53.051Z] [67/94] APMC Umared
+[2026-11-29T10:38:53.052Z] Exact search: APMC Umared, Nagpur, Maharashtra, India
+[2026-11-29T10:38:54.563Z] Town fallback: umared, Nagpur, Maharashtra, India
+[2026-11-29T10:38:56.099Z] NOT FOUND: APMC Umared
+[2026-11-29T10:38:56.101Z] [68/94] APMC Vadgaonpeth
+[2026-11-29T10:38:56.103Z] Exact search: APMC Vadgaonpeth, Kolhapur, Maharashtra, India
+[2026-11-29T10:38:57.552Z] Town fallback: vadgaonpeth, Kolhapur, Maharashtra, India
+[2026-11-29T10:38:59.687Z] NOT FOUND: APMC Vadgaonpeth
+[2026-11-29T10:38:59.689Z] [69/94] APMC Vaduj
+[2026-11-29T10:38:59.690Z] Exact search: APMC Vaduj, Satara, Maharashtra, India
+[2026-11-29T10:39:01.424Z] Town fallback: vaduj, Satara, Maharashtra, India
+[2026-11-29T10:39:03.074Z] APPROXIMATE: APMC Vaduj => 17.5950822, 74.4504661
+[2026-11-29T10:39:03.075Z] OSM location: Vaduj, Khatav, Satara, Maharashtra, 415506, India
+[2026-11-29T10:39:04.007Z] [70/94] APMC Vai
+[2026-11-29T10:39:04.008Z] Exact search: APMC Vai, Satara, Maharashtra, India
+[2026-11-29T10:39:05.724Z] Town fallback: vai, Satara, Maharashtra, India
+[2026-11-29T10:39:07.877Z] NOT FOUND: APMC Vai
+[2026-11-29T10:39:07.881Z] [71/94] APMC Vaijpur
+[2026-11-29T10:39:07.883Z] Exact search: APMC Vaijpur, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:39:09.618Z] Town fallback: vaijpur, Chattrapati Sambhajinagar, Maharashtra, India
+[2026-11-29T10:39:11.189Z] NOT FOUND: APMC Vaijpur
+[2026-11-29T10:39:11.192Z] [72/94] APMC Vita
+[2026-11-29T10:39:11.193Z] Exact search: APMC Vita, Sangli, Maharashtra, India
+[2026-11-29T10:39:12.901Z] Town fallback: vita, Sangli, Maharashtra, India
+[2026-11-29T10:39:15.154Z] APPROXIMATE: APMC Vita => 17.271977, 74.5372841
+[2026-11-29T10:39:15.156Z] OSM location: Vita, Khanapur, Sangli District, Maharashtra, 415311, India
+[2026-11-29T10:39:15.786Z] [73/94] APMC Yeola
+[2026-11-29T10:39:15.787Z] Exact search: APMC Yeola, Nashik, Maharashtra, India
+[2026-11-29T10:39:18.014Z] Town fallback: yeola, Nashik, Maharashtra, India
+[2026-11-29T10:39:19.451Z] APPROXIMATE: APMC Yeola => 20.0429079, 74.4880389
+[2026-11-29T10:39:19.452Z] OSM location: Yeola, Yeola Taluka, Nashik District, Maharashtra, 423400, India
+[2026-11-29T10:39:20.086Z] [74/94] Armori(Desaiganj)
+[2026-11-29T10:39:20.087Z] Exact search: Armori(Desaiganj), Gadchiroli, Maharashtra, India
+[2026-11-29T10:39:22.219Z] Town fallback: armori desaiganj, Gadchiroli, Maharashtra, India
+[2026-11-29T10:39:23.642Z] NOT FOUND: Armori(Desaiganj)
+[2026-11-29T10:39:23.644Z] [75/94] Chandrapur(Ganjwad)
+[2026-11-29T10:39:23.646Z] Exact search: Chandrapur(Ganjwad), Chandrapur, Maharashtra, India
+[2026-11-29T10:39:25.290Z] Town fallback: chandrapur ganjwad, Chandrapur, Maharashtra, India
+[2026-11-29T10:39:26.730Z] NOT FOUND: Chandrapur(Ganjwad)
+[2026-11-29T10:39:26.732Z] [76/94] Dindori(Vani)
+[2026-11-29T10:39:26.734Z] Exact search: Dindori(Vani), Nashik, Maharashtra, India
+[2026-11-29T10:39:28.260Z] Town fallback: dindori vani, Nashik, Maharashtra, India
+[2026-11-29T10:39:29.997Z] NOT FOUND: Dindori(Vani)
+[2026-11-29T10:39:30.000Z] [77/94] Junnar(Narayangaon)
+[2026-11-29T10:39:30.001Z] Exact search: Junnar(Narayangaon), Pune, Maharashtra, India
+[2026-11-29T10:39:32.158Z] Town fallback: junnar narayangaon, Pune, Maharashtra, India
+[2026-11-29T10:39:33.617Z] NOT FOUND: Junnar(Narayangaon)
+[2026-11-29T10:39:33.619Z] [78/94] Khed(Chakan)
+[2026-11-29T10:39:33.620Z] Exact search: Khed(Chakan), Pune, Maharashtra, India
+[2026-11-29T10:39:35.328Z] Town fallback: khed chakan, Pune, Maharashtra, India
+[2026-11-29T10:39:37.161Z] NOT FOUND: Khed(Chakan)
+[2026-11-29T10:39:37.165Z] [79/94] Krushna Krishi Bazar, Washim
+[2026-11-29T10:39:37.166Z] Exact search: Krushna Krishi Bazar, Washim, Washim, Maharashtra, India
+[2026-11-29T10:39:38.615Z] Town fallback: krushna krishi bazar washim, Washim, Maharashtra, India
+[2026-11-29T10:39:40.335Z] NOT FOUND: Krushna Krishi Bazar, Washim
+[2026-11-29T10:39:40.337Z] [80/94] Lasalgaon(Niphad)
+[2026-11-29T10:39:40.338Z] Exact search: Lasalgaon(Niphad), Nashik, Maharashtra, India
+[2026-11-29T10:39:42.089Z] Town fallback: lasalgaon niphad, Nashik, Maharashtra, India
+[2026-11-29T10:39:43.728Z] APPROXIMATE: Lasalgaon(Niphad) => 20.1426837, 74.2377507
+[2026-11-29T10:39:43.729Z] OSM location: Lasalgaon, Niphad Taluka, Nashik District, Maharashtra, 422306, India
+[2026-11-29T10:39:44.569Z] [81/94] Lasalgaon(Vinchur)
+[2026-11-29T10:39:44.571Z] Exact search: Lasalgaon(Vinchur), Nashik, Maharashtra, India
+[2026-11-29T10:39:46.797Z] Town fallback: lasalgaon vinchur, Nashik, Maharashtra, India
+[2026-11-29T10:39:48.447Z] NOT FOUND: Lasalgaon(Vinchur)
+[2026-11-29T10:39:48.449Z] [82/94] Laxmi-Sopan Agriculture Produce Marketing Co Ltd, Barshi, Dist Solapur
+[2026-11-29T10:39:48.450Z] Exact search: Laxmi-Sopan Agriculture Produce Marketing Co Ltd, Barshi, Dist Solapur, Solapur, Maharashtra, India
+[2026-11-29T10:39:50.781Z] Town fallback: laxmi sopan agriculture marketing ltd barshi dist solapur, Solapur, Maharashtra, India
+[2026-11-29T10:39:52.434Z] NOT FOUND: Laxmi-Sopan Agriculture Produce Marketing Co Ltd, Barshi, Dist Solapur
+[2026-11-29T10:39:52.436Z] [83/94] Newasa(Ghodegaon)
+[2026-11-29T10:39:52.437Z] Exact search: Newasa(Ghodegaon), Ahilyanagar, Maharashtra, India
+[2026-11-29T10:39:54.278Z] Town fallback: newasa ghodegaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:39:57.028Z] NOT FOUND: Newasa(Ghodegaon)
+[2026-11-29T10:39:57.030Z] [84/94] Omchatinya Multi State Agro Purpose Co-Op Society, Dist Ahilyanagar
+[2026-11-29T10:39:57.031Z] Exact search: Omchatinya Multi State Agro Purpose Co-Op Society, Dist Ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:39:58.974Z] Town fallback: omchatinya multi state agro purpose society dist ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:00.612Z] NOT FOUND: Omchatinya Multi State Agro Purpose Co-Op Society, Dist Ahilyanagar
+[2026-11-29T10:40:00.614Z] [85/94] Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar
+[2026-11-29T10:40:00.615Z] Exact search: Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:02.499Z] Town fallback: prasanna krushi tal parnet dist ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:04.509Z] NOT FOUND: Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar
+[2026-11-29T10:40:04.512Z] [86/94] Pune(Khadiki)
+[2026-11-29T10:40:04.513Z] Exact search: Pune(Khadiki), Pune, Maharashtra, India
+[2026-11-29T10:40:06.259Z] Town fallback: pune khadiki, Pune, Maharashtra, India
+[2026-11-29T10:40:07.695Z] NOT FOUND: Pune(Khadiki)
+[2026-11-29T10:40:07.698Z] [87/94] Pune(Manjri)
+[2026-11-29T10:40:07.699Z] Exact search: Pune(Manjri), Pune, Maharashtra, India
+[2026-11-29T10:40:09.215Z] Town fallback: pune manjri, Pune, Maharashtra, India
+[2026-11-29T10:40:10.963Z] NOT FOUND: Pune(Manjri)
+[2026-11-29T10:40:10.965Z] [88/94] Pune(Moshi)
+[2026-11-29T10:40:10.966Z] Exact search: Pune(Moshi), Pune, Maharashtra, India
+[2026-11-29T10:40:12.707Z] Town fallback: pune moshi, Pune, Maharashtra, India
+[2026-11-29T10:40:14.248Z] NOT FOUND: Pune(Moshi)
+[2026-11-29T10:40:14.250Z] [89/94] Pune(Pimpri)
+[2026-11-29T10:40:14.251Z] Exact search: Pune(Pimpri), Pune, Maharashtra, India
+[2026-11-29T10:40:15.787Z] Town fallback: pune pimpri, Pune, Maharashtra, India
+[2026-11-29T10:40:17.219Z] NOT FOUND: Pune(Pimpri)
+[2026-11-29T10:40:17.227Z] [90/94] Rahuri(Vambori)
+[2026-11-29T10:40:17.232Z] Exact search: Rahuri(Vambori), Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:18.953Z] Town fallback: rahuri vambori, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:21.107Z] NOT FOUND: Rahuri(Vambori)
+[2026-11-29T10:40:21.110Z] [91/94] Sangli(Phale, Bhajipala Market)
+[2026-11-29T10:40:21.111Z] Exact search: Sangli(Phale, Bhajipala Market), Sangli, Maharashtra, India
+[2026-11-29T10:40:22.534Z] Town fallback: sangli phale bhajipala, Sangli, Maharashtra, India
+[2026-11-29T10:40:24.788Z] NOT FOUND: Sangli(Phale, Bhajipala Market)
+[2026-11-29T10:40:24.791Z] [92/94] Shevgaon(Bodhegaon)
+[2026-11-29T10:40:24.792Z] Exact search: Shevgaon(Bodhegaon), Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:27.077Z] Town fallback: shevgaon bodhegaon, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:28.774Z] NOT FOUND: Shevgaon(Bodhegaon)
+[2026-11-29T10:40:28.776Z] [93/94] Shree Sairaj Krushi Market, Dist Ahilyanagar
+[2026-11-29T10:40:28.777Z] Exact search: Shree Sairaj Krushi Market, Dist Ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:30.521Z] Town fallback: shree sairaj krushi dist ahilyanagar, Ahilyanagar, Maharashtra, India
+[2026-11-29T10:40:32.675Z] NOT FOUND: Shree Sairaj Krushi Market, Dist Ahilyanagar
+[2026-11-29T10:40:32.677Z] [94/94] Sindi (Selu)
+[2026-11-29T10:40:32.679Z] Exact search: Sindi (Selu), Wardha, Maharashtra, India
+[2026-11-29T10:40:34.203Z] Town fallback: sindi selu, Wardha, Maharashtra, India
+[2026-11-29T10:40:35.653Z] NOT FOUND: Sindi (Selu)
+[2026-11-29T10:40:35.655Z] ========== SUMMARY ==========
+[2026-11-29T10:40:35.656Z] Processed: 94
+[2026-11-29T10:40:35.658Z] Exact: 6
+[2026-11-29T10:40:35.659Z] Approximate: 38
+[2026-11-29T10:40:35.661Z] Not found: 50
+[2026-11-29T10:40:35.662Z] Failed: 0
+[2026-11-29T10:40:35.662Z] Mode: LIVE
+[2026-11-29T10:40:35.664Z] ==============================
